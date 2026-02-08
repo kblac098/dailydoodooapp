@@ -1,24 +1,22 @@
-import logo from './logo.svg';
 import './App.css';
+import bran from './images/B.jpg';
+import koko from './images/K.jpg';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+       <div className="App">
+         <header className="App-header">
+           <h1>
+             Welcome to the Daily Doo Doo!
+           </h1>
+           <br />
+           <h3>Who are you here for?</h3>
+           <ul className="App-doge">
+             <li>Brandi<img src={bran} className="App-doge-bran" alt=""/></li>
+             <li>Koko<a className="App-doge-koko-link" href="https://en.wikipedia.org/wiki/Rat"><img src={koko} className="App-doge-koko" alt=""/></a></li>
+            </ul>
+         </header>
+       </div>
   );
 }
 

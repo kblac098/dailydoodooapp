@@ -2,16 +2,27 @@
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.App-doge {
+    display: flex;
+    justify-content: center;
+    max-width: 60vh;
+    list-style-type: none;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.App-doge-bran {
+    max-height: 35vh;
+    max-width:30vw;
+    float: left;
+    padding: 5px;
 }
+
+.App-doge-koko {
+    max-height: 35vh;
+    max-width: 30vw;
+    float: right;
+    padding: 5px;
+}
+
 
 .App-header {
   background-color: #282c34;
@@ -24,15 +35,3 @@
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
